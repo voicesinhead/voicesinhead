@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0f2027,100:2c5364&section=header&text=Paul&fontSize=48&fontColor=ffffff&fontAlignY=40" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0f2027,100:2c5364&section=header&text=voicesinhead&fontSize=48&fontColor=ffffff&fontAlignY=40" alt="Header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&width=560&lines=Building+scrapers+%26+trackers;Automation+%7C+Python+%7C+Go;Learning+IT+security+%26+DevOps" alt="Typing SVG" />
 
